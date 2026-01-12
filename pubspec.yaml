@@ -1,0 +1,37 @@
+name: groweasy_garden
+description: A gardening app to manage zones, soils, plants, tasks & reminders.
+publish_to: 'none' # Kyunki abhi private hai
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'  # Latest Flutter ke liye safe
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Supabase integration
+  supabase_flutter: ^2.8.0  # Latest stable version Jan 2026 tak
+
+  # Optional but recommended future mein use ke liye
+  # cupertino_icons: ^1.0.8   # Agar iOS style icons chahiye
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Agar baad mein assets (images, icons) add karna chahe toh yahan daal dena
+  # assets:
+  #   - assets/images/
+  #   - assets/icons/
+
+  # Custom fonts agar add karna ho
+  # fonts:
+  #   - family: GardenFont
+  #     fonts:
+  #       - asset: fonts/GardenFont-Regular.ttf
